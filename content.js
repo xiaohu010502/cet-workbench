@@ -1,7 +1,7 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
 "news": [
     {
       "id": "n01",
@@ -13,100 +13,100 @@ window.CET_CONTENT = {
     {
       "id": "n02",
       "date": "2026-11-27",
-      "src": "CGTN·Culture",
-      "title": "The Chinese dish likely behind Trump's 'beautiful hat' comment",
-      "link": "https://news.cgtn.com/news/2026-11-27/The-Chinese-dish-likely-behind-Trump-s-beautiful-hat-comment-1SpAKodXBoA/p.html"
-    },
-    {
-      "id": "n03",
-      "date": "2026-11-27",
       "src": "CGTN·Business",
       "title": "Chinese premier chairs State Council meeting on capital market reforms",
       "link": "https://news.cgtn.com/news/2026-11-27/Chinese-premier-chairs-State-Council-meeting-on-capital-market-reforms-1SpyOhw3iCY/p.html"
     },
     {
-      "id": "n04",
+      "id": "n03",
       "date": "2026-11-27",
       "src": "CGTN·China",
       "title": "Chinese business community urges US to withdraw proposed tariff hikes",
       "link": "https://news.cgtn.com/news/2026-11-27/Chinese-business-community-urges-US-to-withdraw-proposed-tariff-hikes-1SpJ8tBnWVi/p.html"
     },
     {
-      "id": "n05",
+      "id": "n04",
       "date": "2026-11-27",
       "src": "CGTN·China",
       "title": "The Iron Bond: Stories from Pak-China Friendship Hospital",
       "link": "https://news.cgtn.com/news/2026-11-27/The-Iron-Bond-Stories-from-Pak-China-Friendship-Hospital-1SpBuoXtDaM/p.html"
     },
     {
+      "id": "n05",
+      "date": "2026-11-25",
+      "src": "CGTN·Culture",
+      "title": "Lhasa's Old Streets and New Vibes, a Mix of Colors",
+      "link": "https://news.cgtn.com/news/2026-11-25/Lhasa-s-Old-Streets-and-New-Vibes-a-Mix-of-Colors--1SkJef0xJuM/p.html"
+    },
+    {
       "id": "n06",
+      "date": "2026-11-24",
+      "src": "CGTN·Sports",
+      "title": "Zhao scores twice to keep China's U17 World Cup hopes alive",
+      "link": "https://news.cgtn.com/news/2026-11-24/Zhao-scores-twice-to-keep-China-s-U17-World-Cup-hopes-alive-1Skg2oGAL16/p.html"
+    },
+    {
+      "id": "n07",
       "date": "2026-11-23",
       "src": "CGTN·Travel",
       "title": "Mainland cultural trips attract visitors from Taiwan at travel fair",
       "link": "https://news.cgtn.com/news/2026-11-23/Mainland-cultural-trips-attract-visitors-from-Taiwan-at-travel-fair-1Sj457qOWYw/p.html"
     },
     {
-      "id": "n07",
+      "id": "n08",
+      "date": "2026-11-19",
+      "src": "CGTN·Culture",
+      "title": "Over half a century of diplomatic relations celebrated in Reykjavik",
+      "link": "https://news.cgtn.com/news/2026-11-19/Over-half-a-century-of-diplomatic-relations-celebrated-in-Reykjavik-1ScpXorYTxm/p.html"
+    },
+    {
+      "id": "n09",
       "date": "2026-11-19",
       "src": "CGTN·Business",
       "title": "Global investors take long-term view of Chinese assets, executives say",
       "link": "https://news.cgtn.com/news/2026-11-19/Global-investors-take-long-term-view-of-Chinese-assets-executives-say-1ScsW09Ury8/p.html"
     },
     {
-      "id": "n08",
-      "date": "2026-11-18",
-      "src": "CGTN·Culture",
-      "title": "Conductor Marin Alsop leads Philly Orchestra's return to China",
-      "link": "https://news.cgtn.com/news/2026-11-18/Conductor-Marin-Alsop-leads-Philly-Orchestra-s-return-to-China-1SaquHoNE6k/p.html"
-    },
-    {
-      "id": "n09",
+      "id": "n10",
       "date": "2026-11-17",
       "src": "CGTN·Business",
       "title": "China-ASEAN cooperation injects new momentum into regional economy",
       "link": "https://news.cgtn.com/news/2026-11-17/China-ASEAN-cooperation-injects-new-momentum-into-regional-economy-1S96dy0OkHm/p.html"
     },
     {
-      "id": "n10",
-      "date": "2026-11-11",
+      "id": "n11",
+      "date": "2026-11-14",
       "src": "CGTN·Culture",
-      "title": "How Wuyuan Bay reclaimed its place in the city",
-      "link": "https://news.cgtn.com/news/2026-11-11/How-Wuyuan-Bay-reclaimed-its-place-in-the-city-1RZ1W7BK1ZS/p.html"
+      "title": "Fujian holds grand tribute to Mazu, China's beloved sea goddess",
+      "link": "https://news.cgtn.com/news/2026-11-14/Fujian-holds-grand-tribute-to-Mazu-China-s-beloved-sea-goddess-1S41yYO4RDW/p.html"
     },
     {
-      "id": "n11",
+      "id": "n12",
       "date": "2026-11-11",
       "src": "CGTN·Travel",
       "title": "Hongcun village: An open-air art studio",
       "link": "https://news.cgtn.com/news/2026-11-11/Hongcun-village-An-open-air-art-studio-1RW10IZ0FZ6/p.html"
     },
     {
-      "id": "n12",
+      "id": "n13",
       "date": "2026-11-07",
       "src": "CGTN·Travel",
       "title": "A taste of Shantou: Fresh seafood rice rolls",
       "link": "https://news.cgtn.com/news/2026-11-07/A-taste-of-Shantou-Fresh-seafood-rice-rolls-1RSqvl5A8Du/p.html"
     },
     {
-      "id": "n13",
-      "date": "2026-10-28",
-      "src": "CGTN·Sports",
-      "title": "Zhang Yufei, Zhang Zhanshuo shine as Asian records tumble in Beijing",
-      "link": "https://news.cgtn.com/news/2026-10-28/Zhang-Yufei-Zhang-Zhanshuo-shine-as-Asian-records-tumble-in-Beijing-1RBulzpApva/p.html"
-    },
-    {
       "id": "n14",
       "date": "2026-10-15",
       "src": "CGTN·Sports",
-      "title": "Changchun welcomes flame as 2027 Winter Universiade countdown begins",
-      "link": "https://news.cgtn.com/news/2026-10-15/Changchun-welcomes-flame-as-2027-Winter-Universiade-countdown-begins-1RfXQt5x8kw/p.html"
+      "title": "2026 Baoji Marathon unveils medal design",
+      "link": "https://news.cgtn.com/news/2026-10-15/2026-Baoji-Marathon-unveils-medal-design-1Rgm7JdaeBO/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-10",
+      "date": "2026-10-13",
       "src": "CGTN·Sports",
-      "title": "Zheng Qinwen reaches China Open semifinals with straight-set win",
-      "link": "https://news.cgtn.com/news/2026-10-10/Zheng-Qinwen-reaches-China-Open-semifinals-with-straight-set-win-1R7KP2weY8g/p.html"
+      "title": "Alcaraz exits Shanghai Masters in straight-sets loss",
+      "link": "https://news.cgtn.com/news/2026-10-13/Alcaraz-exits-Shanghai-Masters-in-straight-sets-loss-1RcAQwKYvQI/p.html"
     }
   ],
   "readings": [
