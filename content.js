@@ -1,35 +1,35 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-08",
-      "src": "CGTN·Travel",
-      "title": "Sunset over Chaohu Lake: One of China’s great freshwater lakes",
-      "link": "https://news.cgtn.com/news/2026-12-08/Sunset-over-Chaohu-Lake-One-of-China-s-great-freshwater-lakes-1SI2UrWUVna/p.html"
+      "date": "2026-12-10",
+      "src": "CGTN·China",
+      "title": "Despite tariffs, Chinese EVs still making their way onto US roads",
+      "link": "https://newsus.cgtn.com/news/2026-12-10/Despite-tariffs-Chinese-EVs-still-making-their-way-onto-US-roads-1SKb2gADVhS/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-08",
-      "src": "CGTN·China",
-      "title": "A Factory Through a Panoramic Lens: 9.2% Growth, Made Visible",
-      "link": "https://news.cgtn.com/news/2026-12-08/A-Factory-Through-a-Panoramic-Lens-9-2-Growth-Made-Visible-1SHAf9wuQ6c/p.html"
+      "date": "2026-12-09",
+      "src": "CGTN·Business",
+      "title": "South Africa's first zero-tariff fresh cherries enter Chinese market",
+      "link": "https://news.cgtn.com/news/2026-12-09/South-Africa-s-first-zero-tariff-fresh-cherries-enter-Chinese-market-1SJk6NB7H4A/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "src": "CGTN·China",
-      "title": "Xi calls on China, Poland to open new chapter of friendly cooperation",
-      "link": "https://news.cgtn.com/news/2026-12-08/President-Xi-meets-Polish-PM-1SHWUkCuWSk/p.html"
+      "title": "Mainland criticizes Taiwan regional leader's defense buildup remarks",
+      "link": "https://news.cgtn.com/news/2026-12-09/Mainland-criticizes-Taiwan-regional-leader-s-defense-buildup-remarks-1SJotDFOafm/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "src": "CGTN·China",
-      "title": "Mixed-media artist explores fusion of ceramics and painting",
-      "link": "https://news.cgtn.com/news/2026-12-08/Mixed-media-artist-explores-fusion-of-ceramics-and-painting-1SHMimA4yZi/p.html"
+      "title": "BRICS forum in Xiamen highlights cooperation, shared development",
+      "link": "https://news.cgtn.com/news/2026-12-09/BRICS-forum-in-Xiamen-highlights-cooperation-shared-development-1SJo9mLIBuo/p.html"
     },
     {
       "id": "n05",
@@ -41,9 +41,9 @@ window.CET_CONTENT = {
     {
       "id": "n06",
       "date": "2026-12-06",
-      "src": "CGTN·Business",
-      "title": "Kenya's UFAA holds billions in unclaimed assets",
-      "link": "https://newsaf.cgtn.com/news/2026-12-06/Kenya-s-UFAA-holds-billions-in-unclaimed-assets-1SEDvQKtGeY/p.html"
+      "src": "CGTN·Travel",
+      "title": "Living cultural system behind Chinese food in ancient times",
+      "link": "https://news.cgtn.com/news/2026-12-06/Living-cultural-system-behind-Chinese-food-in-ancient-times-1SEcMkLUT72/p.html"
     },
     {
       "id": "n07",
@@ -54,31 +54,31 @@ window.CET_CONTENT = {
     },
     {
       "id": "n08",
-      "date": "2026-12-05",
-      "src": "CGTN·Travel",
-      "title": "Breathtaking sea of clouds engulfs Taihang Mountain road",
-      "link": "https://news.cgtn.com/news/2026-12-05/Breathtaking-sea-of-clouds-engulfs-Taihang-Mountain-road-1SBzwA0OMNO/p.html"
+      "date": "2026-12-04",
+      "src": "CGTN·Business",
+      "title": "OECD lifts 2026 China growth forecast to 4.6%",
+      "link": "https://news.cgtn.com/news/2026-12-04/news-1SBpHY5S8Mw/p.html"
     },
     {
       "id": "n09",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "src": "CGTN·Business",
-      "title": "China Tech Weekly: Space, AI biotech, foldables",
-      "link": "https://news.cgtn.com/news/2026-12-02/China-Tech-Weekly-Space-AI-biotech-foldables-1SxYs4lIK0o/p.html"
+      "title": "A trade corridor: How China-Laos rail reshapes regional trade",
+      "link": "https://news.cgtn.com/news/2026-12-03/A-corridor-How-a-railway-is-rewiring-China-Laos-trade-and-beyond-1SzzD9RpmJq/p.html"
     },
     {
       "id": "n10",
-      "date": "2026-11-30",
-      "src": "CGTN·Business",
-      "title": "China-US business exchanges see strong momentum in 2026",
-      "link": "https://news.cgtn.com/news/2026-11-30/China-US-business-exchanges-see-strong-momentum-in-2026-1SuDTRTFhWE/p.html"
-    },
-    {
-      "id": "n11",
       "date": "2026-11-27",
       "src": "CGTN·Culture",
       "title": "The Chinese dish likely behind Trump's 'beautiful hat' comment",
       "link": "https://news.cgtn.com/news/2026-11-27/The-Chinese-dish-likely-behind-Trump-s-beautiful-hat-comment-1SpAKodXBoA/p.html"
+    },
+    {
+      "id": "n11",
+      "date": "2026-11-26",
+      "src": "CGTN·Travel",
+      "title": "Thanksgiving travel rush amid flight disruptions",
+      "link": "https://newsus.cgtn.com/news/2026-11-26/Thanksgiving-travel-rush-amid-flight-disruptions-1SlReMtm0pi/p.html"
     },
     {
       "id": "n12",
@@ -89,10 +89,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n13",
-      "date": "2026-11-10",
+      "date": "2026-11-15",
       "src": "CGTN·Travel",
-      "title": "INTERPOL operation nets 262 arrests in migrant smuggling crackdown",
-      "link": "https://newsaf.cgtn.com/news/2026-11-10/INTERPOL-operation-nets-262-arrests-in-migrant-smuggling-crackdown-1RXEsb3YCD6/p.html"
+      "title": "Inside Suzhou: Where history meets modern charm",
+      "link": "https://news.cgtn.com/news/2026-11-15/Inside-Suzhou-Where-history-meets-modern-charm-1S5O7vPnWQE/p.html"
     },
     {
       "id": "n14",
