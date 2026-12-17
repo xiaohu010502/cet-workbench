@@ -40,17 +40,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n06",
+      "date": "2026-12-11",
+      "src": "CGTN·Culture",
+      "title": "A classic Kunqu reimagined for the modern stage",
+      "link": "https://news.cgtn.com/news/2026-12-11/A-classic-Kunqu-reimagined-for-the-modern-stage-1SMEw2DzYly/p.html"
+    },
+    {
+      "id": "n07",
       "date": "2026-12-10",
       "src": "CGTN·Business",
       "title": "Graphics: China's trade surges 25 years after WTO entry",
       "link": "https://news.cgtn.com/news/2026-12-10/Graphics-China-s-trade-surges-25-years-after-WTO-entry-1SLhl9GwG8E/p.html"
-    },
-    {
-      "id": "n07",
-      "date": "2026-12-09",
-      "src": "CGTN·Culture",
-      "title": "One voice, two cultures",
-      "link": "https://news.cgtn.com/news/2026-12-09/One-voice-two-cultures-1SBP4Sos0rm/p.html"
     },
     {
       "id": "n08",
@@ -68,17 +68,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n10",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "src": "CGTN·Culture",
-      "title": "Living cultural system behind Chinese food in ancient times",
-      "link": "https://news.cgtn.com/news/2026-12-06/Living-cultural-system-behind-Chinese-food-in-ancient-times-1SEcMkLUT72/p.html"
+      "title": "Blue carpet, global voices: Hainan film festival opens",
+      "link": "https://news.cgtn.com/news/2026-12-07/Blue-carpet-global-voices-Hainan-film-festival-opens-1SG7rZVe5Xy/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-12-05",
+      "date": "2026-12-04",
       "src": "CGTN·Culture",
-      "title": "AI film gala set to open at Hainan film festival",
-      "link": "https://news.cgtn.com/news/2026-12-05/AI-film-gala-set-to-open-at-Hainan-film-festival-1SCVg18MH96/p.html"
+      "title": "From screen to street: How hit dramas are redrawing China's travel map",
+      "link": "https://news.cgtn.com/news/2026-12-04/From-screen-to-street-How-hit-dramas-are-redrawing-China-s-travel-map-1SBvdPnEGcw/p.html"
     },
     {
       "id": "n12",
