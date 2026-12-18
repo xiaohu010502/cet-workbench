@@ -13,65 +13,65 @@ window.CET_CONTENT = {
     {
       "id": "n02",
       "date": "2026-12-18",
+      "src": "CGTN·Culture",
+      "title": "Audrey Tautou on being ready when opportunity knocks",
+      "link": "https://news.cgtn.com/news/2026-12-18/Audrey-Tautou-on-being-ready-when-opportunity-knocks-1SYn04gdHMs/p.html"
+    },
+    {
+      "id": "n03",
+      "date": "2026-12-18",
       "src": "CGTN·China",
       "title": "Preview: CGTN's The Next Big Deal in Yiwu",
       "link": "https://news.cgtn.com/news/2026-12-18/Preview-CGTN-s-The-Next-Big-Deal-in-Yiwu-1SX8pEDLYl2/p.html"
     },
     {
-      "id": "n03",
+      "id": "n04",
       "date": "2026-12-17",
       "src": "CGTN·Travel",
       "title": "How to spend 24 hours in Hainan",
       "link": "https://news.cgtn.com/news/2026-12-17/How-to-spend-24-hours-in-Hainan-1SWOZivxmQE/p.html"
     },
     {
-      "id": "n04",
+      "id": "n05",
       "date": "2026-12-16",
       "src": "CGTN·China",
       "title": "Chinese icebreakers unload supplies in Antarctica",
       "link": "https://news.cgtn.com/news/2026-12-16/Chinese-icebreakers-unload-supplies-in-Antarctica-1SUSACI8BDW/p.html"
     },
     {
-      "id": "n05",
+      "id": "n06",
       "date": "2026-12-15",
       "src": "CGTN·China",
       "title": "Senior CPC official stresses advancing new-type political party system",
       "link": "https://news.cgtn.com/news/2026-12-15/Senior-CPC-official-stresses-advancing-new-type-political-party-system-1STSWKRzU0E/p.html"
     },
     {
-      "id": "n06",
+      "id": "n07",
       "date": "2026-12-13",
       "src": "CGTN·Business",
       "title": "New tools for all trades: Inside China's new quality productive forces",
       "link": "https://news.cgtn.com/news/2026-12-13/New-tools-for-all-trades-Inside-China-s-new-quality-productive-forces-1SQb4EymIqk/p.html"
     },
     {
-      "id": "n07",
+      "id": "n08",
       "date": "2026-12-11",
       "src": "CGTN·Culture",
-      "title": "A classic Kunqu reimagined for the modern stage",
-      "link": "https://news.cgtn.com/news/2026-12-11/A-classic-Kunqu-reimagined-for-the-modern-stage-1SMEw2DzYly/p.html"
+      "title": "Which films topped critics'shared lists of 2026?",
+      "link": "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html"
     },
     {
-      "id": "n08",
+      "id": "n09",
       "date": "2026-12-11",
       "src": "CGTN·Business",
       "title": "How China is shaping its next stage of development",
       "link": "https://news.cgtn.com/news/2026-12-11/How-China-is-shaping-its-next-stage-of-development-1SMSUwEXepi/p.html"
     },
     {
-      "id": "n09",
+      "id": "n10",
       "date": "2026-12-09",
       "src": "CGTN·Business",
       "title": "Secretary general of metropolis: Cities drive real change",
       "link": "https://news.cgtn.com/news/2026-12-09/Secretary-general-of-metropolis-Cities-drive-real-change-1SJQgy0az9m/p.html"
-    },
-    {
-      "id": "n10",
-      "date": "2026-12-07",
-      "src": "CGTN·Culture",
-      "title": "Blue carpet, global voices: Hainan film festival opens",
-      "link": "https://news.cgtn.com/news/2026-12-07/Blue-carpet-global-voices-Hainan-film-festival-opens-1SG7rZVe5Xy/p.html"
     },
     {
       "id": "n11",
@@ -82,10 +82,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n12",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "src": "CGTN·Culture",
-      "title": "From screen to street: How hit dramas are redrawing China's travel map",
-      "link": "https://news.cgtn.com/news/2026-12-04/From-screen-to-street-How-hit-dramas-are-redrawing-China-s-travel-map-1SBvdPnEGcw/p.html"
+      "title": "The young entrepreneurs making waves in a historic Suzhou water town",
+      "link": "https://news.cgtn.com/news/2026-12-05/The-young-entrepreneurs-making-waves-in-a-historic-Suzhou-water-town-1SDfCBaG0aA/p.html"
     },
     {
       "id": "n13",
