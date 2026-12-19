@@ -6,30 +6,30 @@ window.CET_CONTENT = {
     {
       "id": "n01",
       "date": "2026-12-18",
-      "src": "CGTN·Culture",
-      "title": "Audrey Tautou on being ready when opportunity knocks",
-      "link": "https://news.cgtn.com/news/2026-12-18/Audrey-Tautou-on-being-ready-when-opportunity-knocks-1SYn04gdHMs/p.html"
-    },
-    {
-      "id": "n02",
-      "date": "2026-12-18",
       "src": "CGTN·China",
       "title": "Xi signs order to issue regulations on military healthcare",
       "link": "https://news.cgtn.com/news/2026-12-18/Xi-signs-order-to-issue-regulations-on-military-healthcare-1SYQGgKBpqo/p.html"
     },
     {
-      "id": "n03",
+      "id": "n02",
       "date": "2026-12-18",
       "src": "CGTN·China",
       "title": "Chinese FM to attend WAICO council plenary session in Shanghai",
       "link": "https://news.cgtn.com/news/2026-12-18/Chinese-FM-to-attend-WAICO-council-plenary-session-in-Shanghai-1SYtisF4WSk/p.html"
     },
     {
-      "id": "n04",
+      "id": "n03",
       "date": "2026-12-18",
       "src": "CGTN·China",
       "title": "One year on, Hainan FTP sees fresh momentum from expanded opening up",
       "link": "https://news.cgtn.com/news/2026-12-18/One-year-on-Hainan-FTP-sees-fresh-momentum-from-expanded-opening-up-1SY5D3GfD2w/p.html"
+    },
+    {
+      "id": "n04",
+      "date": "2026-12-17",
+      "src": "CGTN·Culture",
+      "title": "CMG unveils theme, logo and mascots for 2027 Spring Festival Gala",
+      "link": "https://news.cgtn.com/news/2026-12-17/CMG-unveils-theme-and-logo-for-2027-Spring-Festival-Gala-1SWAgBaksPm/p.html"
     },
     {
       "id": "n05",
@@ -68,10 +68,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n10",
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "src": "CGTN·Culture",
-      "title": "Which films topped critics'shared lists of 2026?",
-      "link": "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html"
+      "title": "A journey of mutual discovery",
+      "link": "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html"
     },
     {
       "id": "n11",
@@ -82,10 +82,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n12",
-      "date": "2026-12-05",
+      "date": "2026-12-07",
       "src": "CGTN·Culture",
-      "title": "The young entrepreneurs making waves in a historic Suzhou water town",
-      "link": "https://news.cgtn.com/news/2026-12-05/The-young-entrepreneurs-making-waves-in-a-historic-Suzhou-water-town-1SDfCBaG0aA/p.html"
+      "title": "Blue carpet, global voices: Hainan film festival opens",
+      "link": "https://news.cgtn.com/news/2026-12-07/Blue-carpet-global-voices-Hainan-film-festival-opens-1SG7rZVe5Xy/p.html"
     },
     {
       "id": "n13",
