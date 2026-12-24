@@ -7,36 +7,36 @@ window.CET_CONTENT = {
       "id": "n01",
       "date": "2026-12-23",
       "src": "CGTN·China",
-      "title": "Why thousands of fans are going wild for China’s amateur football",
-      "link": "https://newsus.cgtn.com/news/2026-12-23/Why-thousands-of-fans-are-going-wild-for-China-s-amateur-football-1T4pbugjNeM/p.html"
+      "title": "Authority: Breakthroughs made in China’s transport sector in 2026",
+      "link": "https://news.cgtn.com/news/2026-12-23/Authority-Breakthroughs-made-in-China-s-transport-sector-in-2026-1T6VY0rRroY/p.html"
     },
     {
       "id": "n02",
+      "date": "2026-12-23",
+      "src": "CGTN·China",
+      "title": "Mainland: Macao's success illuminates path on the Taiwan question",
+      "link": "https://news.cgtn.com/news/2026-12-23/Mainland-Macao-s-success-illuminates-path-on-the-Taiwan-question--1T6LCdv0Kdi/p.html"
+    },
+    {
+      "id": "n03",
       "date": "2026-12-22",
       "src": "CGTN·Sports",
       "title": "Cyclists compete across China-Vietnam border",
       "link": "https://news.cgtn.com/news/2026-12-22/Cyclists-compete-across-China-Vietnam-border-1T5lKrvSQlW/p.html"
     },
     {
-      "id": "n03",
-      "date": "2026-12-22",
-      "src": "CGTN·China",
-      "title": "Chinese FM calls on EU to view China objectively, rationally",
-      "link": "https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/p.html"
-    },
-    {
       "id": "n04",
-      "date": "2026-12-19",
-      "src": "CGTN·Culture",
-      "title": "Harbin Ice-Snow World brings 'Frozen' to life",
-      "link": "https://news.cgtn.com/news/2026-12-19/Harbin-Ice-Snow-World-brings-Frozen-to-life-1T07MkB10vS/p.html"
+      "date": "2026-12-21",
+      "src": "CGTN·China",
+      "title": "Li Junru: Our goal is shared prosperity – for everyone",
+      "link": "https://news.cgtn.com/news/2026-12-21/Li-Junru-Our-goal-is-shared-prosperity-for-everyone-1T2i1l5PqGk/p.html"
     },
     {
       "id": "n05",
       "date": "2026-12-19",
-      "src": "CGTN·China",
-      "title": "China's top legislator pays official goodwill visit to Indonesia",
-      "link": "https://news.cgtn.com/news/2026-12-19/China-s-top-legislator-pays-official-goodwill-visit-to-Indonesia-1SZCsuPhCLu/p.html"
+      "src": "CGTN·Culture",
+      "title": "Harbin Ice-Snow World brings 'Frozen' to life",
+      "link": "https://news.cgtn.com/news/2026-12-19/Harbin-Ice-Snow-World-brings-Frozen-to-life-1T07MkB10vS/p.html"
     },
     {
       "id": "n06",
