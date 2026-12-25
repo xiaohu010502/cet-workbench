@@ -5,24 +5,24 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-23",
-      "src": "CGTN·Travel",
-      "title": "Indo-Pacific Humpback Dolphins: Xiamen's Iconic Marine Residents",
-      "link": "https://news.cgtn.com/news/2026-12-23/Indo-Pacific-Humpback-Dolphins-Xiamen-s-Iconic-Marine-Residents-1T6HYM1lHmo/p.html"
+      "date": "2026-12-24",
+      "src": "CGTN·China",
+      "title": "Can US restriction on chips decide the AI race?",
+      "link": "https://news.cgtn.com/news/2026-12-24/Can-US-restriction-on-chips-decide-the-AI-race--1T8IO6mIh56/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "src": "CGTN·China",
-      "title": "Authority: Breakthroughs made in China’s transport sector in 2026",
-      "link": "https://news.cgtn.com/news/2026-12-23/Authority-Breakthroughs-made-in-China-s-transport-sector-in-2026-1T6VY0rRroY/p.html"
+      "title": "CGTN Poll Review 2026: Why the world needs China more than ever",
+      "link": "https://news.cgtn.com/news/2026-12-24/CGTN-Poll-Review-2026-Why-the-world-needs-China-more-than-ever-1T8wC7sPJ6g/p.html"
     },
     {
       "id": "n03",
       "date": "2026-12-23",
-      "src": "CGTN·China",
-      "title": "Mainland: Macao's success illuminates path on the Taiwan question",
-      "link": "https://news.cgtn.com/news/2026-12-23/Mainland-Macao-s-success-illuminates-path-on-the-Taiwan-question--1T6LCdv0Kdi/p.html"
+      "src": "CGTN·Travel",
+      "title": "Indo-Pacific Humpback Dolphins: Xiamen's Iconic Marine Residents",
+      "link": "https://news.cgtn.com/news/2026-12-23/Indo-Pacific-Humpback-Dolphins-Xiamen-s-Iconic-Marine-Residents-1T6HYM1lHmo/p.html"
     },
     {
       "id": "n04",
@@ -40,17 +40,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n06",
-      "date": "2026-12-21",
-      "src": "CGTN·Travel",
-      "title": "Achievements made by China's homegrown aircraft C919 in 2027",
-      "link": "https://news.cgtn.com/news/2026-12-21/Achievements-made-by-China-s-homegrown-aircraft-C919-in-2027-1T3inOdKvrq/p.html"
+      "date": "2026-12-22",
+      "src": "CGTN·China",
+      "title": "Shannan: A living sanctuary of wildlife in Xizang",
+      "link": "https://news.cgtn.com/news/2026-12-22/Shannan-A-living-sanctuary-of-wildlife-in-Xizang-1T3BsDFeIeI/p.html"
     },
     {
       "id": "n07",
       "date": "2026-12-21",
-      "src": "CGTN·China",
-      "title": "Li Junru: Our goal is shared prosperity – for everyone",
-      "link": "https://news.cgtn.com/news/2026-12-21/Li-Junru-Our-goal-is-shared-prosperity-for-everyone-1T2i1l5PqGk/p.html"
+      "src": "CGTN·Travel",
+      "title": "Achievements made by China's homegrown aircraft C919 in 2027",
+      "link": "https://news.cgtn.com/news/2026-12-21/Achievements-made-by-China-s-homegrown-aircraft-C919-in-2027-1T3inOdKvrq/p.html"
     },
     {
       "id": "n08",
