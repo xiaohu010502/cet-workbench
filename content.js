@@ -5,24 +5,24 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "src": "CGTN·China",
-      "title": "Can US restriction on chips decide the AI race?",
-      "link": "https://news.cgtn.com/news/2026-12-24/Can-US-restriction-on-chips-decide-the-AI-race--1T8IO6mIh56/p.html"
+      "title": "Eight missions on China's space agenda for 2027",
+      "link": "https://news.cgtn.com/news/2026-12-25/Eight-missions-on-China-s-space-agenda-for-2027-1Ta3uQflXhK/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "src": "CGTN·China",
-      "title": "CGTN Poll Review 2026: Why the world needs China more than ever",
-      "link": "https://news.cgtn.com/news/2026-12-24/CGTN-Poll-Review-2026-Why-the-world-needs-China-more-than-ever-1T8wC7sPJ6g/p.html"
+      "title": "CPC leadership meeting stresses actions to pave way for Party congress",
+      "link": "https://news.cgtn.com/news/2026-12-25/CPC-leadership-meeting-stresses-actions-to-pave-way-for-Party-congress-1Talu9teeIw/p.html"
     },
     {
       "id": "n03",
       "date": "2026-12-22",
       "src": "CGTN·China",
-      "title": "Shannan: A living sanctuary of wildlife in Xizang",
-      "link": "https://news.cgtn.com/news/2026-12-22/Shannan-A-living-sanctuary-of-wildlife-in-Xizang-1T3BsDFeIeI/p.html"
+      "title": "Chinese FM calls on EU to view China objectively, rationally",
+      "link": "https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/p.html"
     },
     {
       "id": "n04",
