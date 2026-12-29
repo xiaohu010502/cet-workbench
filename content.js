@@ -12,31 +12,31 @@ window.CET_CONTENT = {
     },
     {
       "id": "n02",
+      "date": "2026-12-28",
+      "src": "CGTN·China",
+      "title": "Guilin Declaration of 5th Lancang-Mekong Cooperation Leader's Meeting",
+      "link": "https://news.cgtn.com/news/2026-12-28/Guilin-Declaration-of-5th-Lancang-Mekong-Cooperation-Leader-s-Meeting-1Tf72kKyRVe/p.html"
+    },
+    {
+      "id": "n03",
+      "date": "2026-12-28",
+      "src": "CGTN·China",
+      "title": "Snow reveals giant tree-like patterns in Xinjiang's Gobi Desert",
+      "link": "https://news.cgtn.com/news/2026-12-28/Snow-reveals-giant-tree-like-patterns-in-Xinjiang-s-Gobi-Desert-1Tf8Mcdb0NG/p.html"
+    },
+    {
+      "id": "n04",
+      "date": "2026-12-26",
+      "src": "CGTN·China",
+      "title": "China Southern Airlines receives its 14th C919 aircraft",
+      "link": "https://news.cgtn.com/news/2026-12-26/China-Southern-Airlines-receives-its-14th-C919-aircraft-1TbWgK5lQas/p.html"
+    },
+    {
+      "id": "n05",
       "date": "2026-12-25",
       "src": "CGTN·Business",
       "title": "Global investors remain bullish on Chinese assets",
       "link": "https://news.cgtn.com/news/2026-12-25/Global-investors-remain-bullish-on-Chinese-assets-1Ta0YR7SPW8/p.html"
-    },
-    {
-      "id": "n03",
-      "date": "2026-12-25",
-      "src": "CGTN·China",
-      "title": "CPC leadership meeting stresses actions to pave way for Party congress",
-      "link": "https://news.cgtn.com/news/2026-12-25/CPC-leadership-meeting-stresses-actions-to-pave-way-for-Party-congress-1Talu9teeIw/p.html"
-    },
-    {
-      "id": "n04",
-      "date": "2026-12-24",
-      "src": "CGTN·China",
-      "title": "Past to present, why they stand with the CPC",
-      "link": "https://news.cgtn.com/news/2026-12-24/Past-to-present-why-they-stand-with-the-CPC-1T7c6W0Tylq/p.html"
-    },
-    {
-      "id": "n05",
-      "date": "2026-12-23",
-      "src": "CGTN·China",
-      "title": "China's top political advisor pays official goodwill visit to Cambodia",
-      "link": "https://news.cgtn.com/news/2026-12-23/China-s-top-political-advisor-pays-official-goodwill-visit-to-Cambodia-1T6Dqo9HyTK/p.html"
     },
     {
       "id": "n06",
