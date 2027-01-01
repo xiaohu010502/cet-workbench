@@ -5,31 +5,31 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "src": "CGTN·China",
-      "title": "The sheep and the New Year wishes it bears",
-      "link": "https://news.cgtn.com/news/2026-12-30/The-sheep-and-the-New-Year-wishes-it-bears-1Ti1NB3mPo4/p.html"
+      "title": "China targets over 75% intelligent coal mine capacity by 2030",
+      "link": "https://news.cgtn.com/news/2026-12-31/China-targets-over-75-intelligent-coal-mine-capacity-by-2030-1Tk4P8Be85a/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "src": "CGTN·China",
-      "title": "China's solar power capacity keeps expanding in 2026",
-      "link": "https://news.cgtn.com/news/2026-12-29/China-s-solar-power-capacity-keeps-expanding-in-2026-1TfsjguuHok/p.html"
+      "title": "Xi Jinping: Let us embrace 2027 with passion and hope",
+      "link": "https://news.cgtn.com/news/2026-12-31/Xi-Jinping-Let-us-embrace-2027-with-passion-and-hope-1TkqCZtOkeI/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-28",
-      "src": "CGTN·Business",
-      "title": "Beyond the box office: Spillovers in China's 2026 economy",
-      "link": "https://news.cgtn.com/news/2026-12-28/Beyond-the-box-office-Spillovers-in-China-s-2026-economy-1TeLOfmVbWg/p.html"
+      "date": "2026-12-31",
+      "src": "CGTN·China",
+      "title": "Super El Niño at peak, intensity to persist through January",
+      "link": "https://news.cgtn.com/news/2026-12-31/Super-El-Ni-o-at-peak-intensity-to-persist-through-January-1Tk3yKMm96o/p.html"
     },
     {
       "id": "n04",
       "date": "2026-12-28",
-      "src": "CGTN·China",
-      "title": "The Great Wall gets a snow-white makeover",
-      "link": "https://news.cgtn.com/news/2026-12-28/The-Great-Wall-gets-a-snow-white-makeover-1TePH1QtXzy/p.html"
+      "src": "CGTN·Business",
+      "title": "Beyond the box office: Spillovers in China's 2026 economy",
+      "link": "https://news.cgtn.com/news/2026-12-28/Beyond-the-box-office-Spillovers-in-China-s-2026-economy-1TeLOfmVbWg/p.html"
     },
     {
       "id": "n05",
